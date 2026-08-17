@@ -1,0 +1,17 @@
+[phases.setup]
+nixPkgs = ["python38Full"]
+
+[phases.install]
+cmds = [
+  "python3.8 -m ensurepip --upgrade",
+  "python3.8 -m pip install --upgrade pip",
+  "python3.8 -m pip install -r pips1.txt",
+  "python3.8 -m pip install -r pips2.txt",
+  "python3.8 -m pip install -r pips3.txt",
+  "python3.8 -m pip install pyromod",
+  "python3.8 -m pip install APScheduler==3.10.0",
+  "python3.8 -m pip install cryptography"
+]
+
+[start]
+cmd = "bash start.sh"

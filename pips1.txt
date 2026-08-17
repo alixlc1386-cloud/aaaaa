@@ -1,0 +1,16 @@
+pyrogram
+beautifulsoup4
+colorama
+pytube
+youtube_search
+bs4
+requests
+apscheduler
+wikipedia
+pytz
+gtts
+ipapi
+pillow
+urllib3
+qrcode
+uptime

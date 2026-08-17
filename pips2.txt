@@ -1,0 +1,15 @@
+psutil
+beautifulsoup4
+TgCrypto
+ffmpeg-python
+jdatetime
+pyPrivnote
+schedule
+youtube-search-python
+pytube
+hurry.filesize
+bs4
+lxml
+OpenCC
+youtube-dl
+aiofiles

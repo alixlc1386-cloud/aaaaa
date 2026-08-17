@@ -1,0 +1,12 @@
+IMDbPY
+pySmartDL
+translate
+beautifulsoup4
+aiohttp
+pyromod
+pymysql
+pymediainfo
+wikipedia
+currencyconverter
+countryinfo
+telegraph
